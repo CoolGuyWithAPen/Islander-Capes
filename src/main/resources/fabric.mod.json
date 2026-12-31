@@ -1,0 +1,54 @@
+{
+	"schemaVersion": 1,
+	"id": "islander-capes",
+	"version": "${version}",
+	"name": "Islander Capes",
+	"description": "Brings your earned capes in Islanders MC to your whole game!",
+	"authors": [
+		"Islander Studios",
+		"CoolGuyWithAPen"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/xUTdsOmB",
+		"sources": "https://github.com",
+		"issues": "https://github.com"
+	},
+	"license": "MIT",
+	"icon": "assets/islander-capes/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "net.islanders.IslanderCapes",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "net.islanders.client.IslanderCapesClient",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"islander-capes.mixins.json",
+		{
+			"config": "islander-capes.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*",
+		"cape-provider": "*"
+	},
+	"custom": {
+		"cape": {
+			"url": "https://capes.islandersmc.net/cape/§id",
+			"rateLimitedReqPerSec": 20
+		}
+	}
+}
