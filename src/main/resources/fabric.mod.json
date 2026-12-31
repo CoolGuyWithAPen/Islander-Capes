@@ -10,8 +10,8 @@
 	],
 	"contact": {
 		"homepage": "https://modrinth.com/project/xUTdsOmB",
-		"sources": "https://github.com",
-		"issues": "https://github.com"
+		"sources": "https://github.com/CoolGuyWithAPen/Islander-Capes",
+		"issues": "https://github.com/CoolGuyWithAPen/Islander-Capes/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/islander-capes/icon.png",
